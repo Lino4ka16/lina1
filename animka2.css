@@ -1,0 +1,17 @@
+.romb{width: 300px; height: 300px; border: 5px solid; background-color: greenyellow;}
+.romb:hover{width: 300px; height: 300px; border: 5px solid; background-color: aqua; transform: rotate(45deg); transition: all 2s}
+.pryama{width: 300px; height: 300px; border: 5px solid; background-color: blueviolet;}
+.pryama:hover{transform: scale(1.5); transition: all 2s; width: 400px; height: 200px;}
+.vpravo{width: 300px; height: 300px; border: 5px solid; background-color: salmon;}
+.vpravo:hover{transform: translate(100px);transition: all 2s;}
+.odin{width: 300px; height: 300px; border: 5px solid;}
+.big{display: flex;}
+.dva{width: 300px; height: 300px; border: 5px solid;}
+.odin:hover+.dva{background-color: aqua;}
+.box1{width: 640px;height: 630px; display: grid; grid-template-columns: 300px 300px; grid-template-rows: 300px 300px;}
+.box1:hover{gap: 30px; transition: all 2;}
+.kot:hover{ border: 5px solid;}
+.big2{display: flex;}
+.ost{width: 300px; height: 300px; border: 5px solid;}
+.dopol{width: 300px; height: 300px; border: 5ps solid;}
+.ost:hover+.dopol{}
